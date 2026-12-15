@@ -1,0 +1,49 @@
+{
+  "app": "DivineNews",
+  "version": 1,
+  "exportedAt": "2026-12-15T22:15:42.078Z",
+  "articles": [
+    {
+      "id": "seed_newsbama",
+      "title": "La caída de NewsBama y el caso de lavado de dinero expuesto por Robert House",
+      "subtitle": "Un entramado de sociedades pantalla, transferencias circulares y una cadena mediática que ya no encuentra a su director.",
+      "category": "Medios",
+      "author": "El AntiChangos",
+      "date": "2026-12-12T10:00:00",
+      "image": "",
+      "body": "El colapso de **NewsBama** ha dejado de ser un asunto interno de un medio en apuros para convertirse en un caso de lavado de dinero de dimensiones aún por medir. La documentación a la que ha tenido acceso la redacción de DivineNews apunta a una red de sociedades pantalla utilizada para mover fondos bajo la apariencia de ingresos publicitarios.\n\nEl hilo lo tira **Robert House**, cuyo informe detalla transferencias circulares entre cuentas vinculadas a la cadena y a intermediarios que, según el propio documento, no prestaron servicio alguno. Las cantidades, repetidas con una regularidad sospechosa, encajan con patrones clásicos de estructuración.\n\nLa pregunta que hoy se hacen los círculos judiciales es doble: quién se benefició realmente de esos flujos y por qué las alarmas internas tardaron tanto en sonar. Mientras tanto, la NERV ha activado una búsqueda de **Don Obama**, figura central del organigrama de NewsBama, cuyo paradero se desconoce desde el colapso.\n\nDivineNews seguirá publicando, a medida que sean verificados, los documentos del caso. Porque en este asunto, como en todos, la verdad no caduca."
+    },
+    {
+      "id": "seed_celda248",
+      "title": "El enigma de la celda 248: la desaparición de Soko y el rastro “M C WAS HERE”",
+      "subtitle": "Una celda vacía, un registro incompleto y una inscripción en la pared que nadie sabe explicar.",
+      "category": "Exclusivas",
+      "author": "El AntiChangos",
+      "date": "2026-12-10T21:30:00",
+      "image": "",
+      "body": "La celda 248 amaneció vacía. **Soko**, recluso cuyo traslado figuraba como rutinario en los registros, no aparece en ningún parte de salida ni en ninguna lista de custodia posterior. Los funcionarios consultados por esta redacción coinciden en un detalle: la puerta no presentaba signos de forzado.\n\nEn la pared del fondo, a la altura de la vista, alguien escribió con trazo firme la frase **“M C WAS HERE”**. La inscripción, fotografiada por este medio, no figura en el inventario previo de la celda, lo que sugiere que fue realizada recientemente y, probablemente, con conocimiento del interior de la instalación.\n\nFuentes judiciales admiten que el libro de visitas de esa semana presenta **tachaduras** y páginas fuera de orden. Nadie ha querido explicar por qué. La investigación interna, según estas fuentes, avanza «con extrema cautela».\n\nLa pregunta no es solo dónde está Soko, sino quién tenía interés —y acceso— para que dejara de estar donde debía."
+    },
+    {
+      "id": "seed_peru",
+      "title": "Perú Chango en Vice City: la ruta de la metanfetamina azul al 99,8% de pureza",
+      "subtitle": "El Cartel de Perú traslada su «meta azul» a Vice City y redibuja el mapa del narcotráfico en la costa.",
+      "category": "Narcotráfico",
+      "author": "El AntiChangos",
+      "date": "2026-12-08T18:45:00",
+      "image": "",
+      "body": "Los análisis de laboratorio incorporados al expediente son inequívocos: la metanfetamina azul interceptada alcanza una pureza del **99,8 %**, una cifra que hasta ahora solo se asociaba a producción de nivel industrial y control químico estricto.\n\nLa mercancía, según la investigación, procede del llamado **Cartel de Perú** —conocido en el submundo como *Perú Chango*—, que habría desplazado su centro de operaciones hacia **Vice City**, aprovechando puertos de baja vigilancia y una red de distribuidores locales de reciente captación.\n\nAgentes consultados por DivineNews describen un esquema en tres fases: **producción** fuera del radar, **transporte** fraccionado en cargas pequeñas y **distribución** mediante intermediarios que desconocen al eslabón superior. Esa compartimentación explica que las detenciones hayan alcanzado hasta ahora solo a mandos intermedios.\n\nLa NERV, por su parte, no descarta que la ruta esté conectada con otros focos abiertos en este mismo informativo. Seguiremos el rastro."
+    },
+    {
+      "id": "seed_nigbuild",
+      "title": "Memorias de la Ley Innata: las claves tras la salida del Fiscal Nigbuild",
+      "subtitle": "La dimisión del Fiscal Nigbuild y el dossier de auditoría judicial que sacude los cimientos del macrojuicio.",
+      "category": "Justicia",
+      "author": "El AntiChangos",
+      "date": "2026-12-14T09:15:00",
+      "image": "",
+      "body": "La **dimisión del Fiscal Nigbuild** ha precipitado una crisis institucional en pleno macrojuicio. Su salida llega apenas días después de que se hiciera público un dossier de auditoría judicial que cuestiona la tramitación de varias diligencias clave.\n\nEl documento, que DivineNews ha analizado en profundidad, recoge **irregularidades de procedimiento** y plazos incumplidos que, de confirmarse, podrían comprometer la validez de pruebas ya admitidas. Las memorias personales de la llamada **Ley Innata** —el conjunto de principios que Nigbuild decía defender— aparecen citadas en varios pasajes como contraste con la práctica real.\n\nEn paralelo, el **Colegio de Periodistas y Abogados** ha dirigido un ultimátum al **Juez Paulo Augusto** ante el colapso del proceso, exigiendo medidas inmediatas para garantizar las garantías de todas las partes.\n\nEl desenlace está abierto. Lo que ya no admite duda es que la Justicia vuelve a estar bajo el escrutinio de la ciudadanía."
+    }
+  ],
+  "videos": [],
+  "sedePhotos": {}
+}
